@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mint project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero {
+      background-image: url('nature.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+    }
+    .hero h1 {
+      font-weight: 700;
+    }
+    .hero h2 {
+      font-weight: 600;
+    }
+    .btn-signup {
+      background-color: #ff8c00;
+      color: white;
+      border: none;
+    }
+    .features {
+      padding: 60px 0;
+      text-align: center;
+    }
+    .credit-score {
+      font-size: 24px;
+      color: #748;
+    }
+    .navbar h1{
+        color:green;
+        font-size:40px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <img src="mint_logo-removebg-preview.png"h1 alt="Mint" height="90">
+        <h1>Mint</h1>
+      </a>
+      <div class="collapse navbar-collapse justify-content-center">
+        <ul class="navbar-nav mb-2 mb-lg-0 gap-4">
+          <li class="nav-item"><a class="nav-link" href="#">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Find Savings</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Support</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Tools & Tips</a></li>
+        </ul>
+      </div>
+      <div>
+        <a class="btn btn-link me-2 text-decoration-none" href="#">Login</a>
+        <a class="btn btn-signup" href="#">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="text-success">BE GOOD WITH YOUR MONEY</h1>
+      <h2 class="text-white">SO YOU CAN BE CREATIVE WITH YOUR TIME</h2>
+      <p class="mt-3 mb-4">See, understand, and do more with your finances every day.</p>
+      <a href="#" class="btn btn-signup btn-lg">Sign Up Free</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features bg-light">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-md-4">
+          <h5 class="fw-bold">Bills? Paid</h5>
+          <p>Don't miss a bill again. See and pay your bills in one place.</p>
+          <img src="transaction.png" alt="" height="60px">
+          <p><span class="badge bg-success"></span> Bills Due </p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="fw-bold">All-in-one? Done</h5>
+          <p>From money and budgeting to customized tips and more—get a clear view of your total financial life.</p>
+          <div style="width: 60px; height: 60px; margin: 0 auto;">
+            <img src="cred1-removebg-preview.png" alt="Budget Icon" class="img-fluid"  height="60px"/>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <h5 class="fw-bold">Credit? Checked</h5>
+          <p>Find out yours and learn how you can improve it. It’s totally free.</p>
+          <img src="credit-card.png" alt="" height="50px">
+          <p class="credit-score">748</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personalized Section -->
+<section class="py-5 bg-white">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Image -->
+      <div class="col-lg-6 mb-4 mb-lg-0 text-center">
+        <img src="credit lap.jpg" alt="Tablet Image" class="img-fluid" style="max-width: 100%; height: 300px;">
+      </div>
+      <!-- Text Content -->
+      <div class="col-lg-6">
+        <h5 class="fw-bold mb-3">Personalized for you</h5>
+        <ul class="list-unstyled">
+          <li class="mb-3">
+            ✅ Create budgets that make sense today and set you up for success tomorrow.
+          </li>
+          <li class="mb-3">
+            ✅ Receive alerts for unusual account charges, and get custom tips for reducing fees and saving money.
+          </li>
+          <li class="mb-3">
+            ✅ Get your free credit score and learn how you can improve it now to get the things you want later.
+          </li>
+        </ul>
+        <a href="#" class="text-primary text-decoration-none">Sign up free</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Secure Section -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center flex-lg-row-reverse">
+      <!-- Image -->
+      <div class="col-lg-6 mb-4 mb-lg-0 text-center">
+        <img src="phone.jpg" alt="Phone Image" class="img-fluid" style="max-width: 100%; height: 400px;">
+      </div>
+      <!-- Text Content -->
+      <div class="col-lg-6">
+        <h5 class="fw-bold mb-3">Get started simply & securely</h5>
+        <ul class="list-unstyled">
+          <li class="mb-3">
+            🔒 It’s easy to set up your free account in seconds, and help’s available if you should ever need it.
+          </li>
+          <li class="mb-3">
+            🔐 We’re obsessive about security and protect your data with the same 128-bit encryption and physical security that banks use.
+          </li>
+          <li class="mb-3">
+            🛡️ Mint comes from the makers of TurboTax® and Quicken®, trusted by millions every year with their most sensitive data.
+          </li>
+        </ul>
+        <a href="#" class="text-primary text-decoration-none">Learn more about Security</a>
+      </div>
+    </div>
+  </div>
+</section>
+  <style>
+    .feature-icon img {
+      max-width: 100%;
+      height: auto;
+    }
+    .cta-section {
+      background: linear-gradient(to bottom, #d6ede3, #a0cfc9);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .mint-logo {
+      margin-bottom: 20px;
+    }
+    .btn-outline-light {
+      border-color: #fff;
+      color: #fff;
+    }
+    .Features Section h6{
+        font-weight: 80px;
+
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <div class="container text-center my-5">
+    <h4><strong>Intuitive features, powerful results</strong></h4>
+    <p class="text-muted">
+      Mint is versatile enough to help anyone’s money make sense without much effort.
+      There’s no wrong way to use it, and nothing to lose getting started.
+      You’ll be surprised how life-changing something so simple can be.
+    </p>
+    <a href="#" class="text-primary">Learn more</a>
+  </div>
+
+  <!-- Features Section -->
+  <div class="container my-5">
+    <div class="row text-center">
+      <div class="col-md-4">
+        <img src="la1.jpg" class="img-fluid mb-3" alt="Budgets" height="100px">
+        <h6><strong>Budgets that work</strong></h6>
+        <p class="text-muted">Create budgets you can actually stick to, and see how you’re spending your money.</p>
+      </div>
+      <div class="col-md-4">
+        <img src="sam1.jpg" class="img-fluid mb-3" alt="Money on the go">
+        <h6><strong>Money on the go</strong></h6>
+        <p class="text-muted">Phone & tablet apps to manage your money from wherever you are.</p>
+      </div>
+      <div class="col-md-4">
+        <img src="la1 (3).jpg" class="img-fluid mb-3" alt="Bill pay">
+        <h6><strong>Bill pay made effortless</strong></h6>
+        <p class="text-muted">Organize bills in one central place and pay them on the spot.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Section -->
+  <div class="cta-section">
+    <div class="last">
+       <img src="mint_logo-removebg-preview.png" alt="Mint Logo" class="mint-logo"  height="200">
+    </div>
+    <h3 class="fw-bold">See what’s fresh<br>with Mint</h3>
+    <p class="mt-3">Our fresh new look is just the beginning. Learn about the launch of Mint Bills and other news from the world of money management.</p>
+    <a href="#" class="btn btn-outline-light mt-3">News & Press Releases</a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .btn-orange {
+      background-color: #f7931e;
+      color: white;
+    }
+    .btn-orange:hover {
+      background-color: #e67e00;
+    }
+    .footer {
+      background-color: #111;
+      color: white;
+      padding: 40px 0;
+    }
+    .footer a {
+      color: #fff;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .app-icons img {
+      height: 40px;
+      margin: 10px;
+    }
+    .disclaimer {
+      font-size: 0.8rem;
+      color: #666;
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Sign-up Section -->
+<div class="container text-center my-5">
+  <h2 class="fw-bold">Sign up for Mint today</h2>
+  <p class="text-muted">From budgets and bills to free credit score and more, you’ll discover the effortless way to stay on top of it all.</p>
+  <div class="d-flex justify-content-center gap-2 mt-3">
+    <button class="btn btn-orange px-4">CREATE AN ACCOUNT</button>
+    <button class="btn btn-outline-secondary px-4">LOGIN</button>
+  </div>
+  <div class="disclaimer mt-3">
+    <small><sup>1</sup> Intuit is not a credit repair company. We do not provide credit repair services to repair or improve your credit profile or score. All information is provided for educational use only.</small>
+  </div>
+</div>
+
+<!-- App Download Section -->
+<div class="footer text-center">
+  <h5 class="mb-4">Download our free mobile app</h5>
+  <div class="app-icons d-flex justify-content-center flex-wrap mb-4">
+    <img src="app_store_logo-removebg-preview.png" alt="App Store">
+    <img src="windows_logo-removebg-preview.png" alt="Windows Phone">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon App">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="container text-center">
+    <div class="mb-3">
+      <img src="intuit_logo-removebg-preview.png" alt="Intuit Logo" height="40">
+    </div>
+    <div class="mb-2">
+      <a href="#" class="me-3">SUPPORT</a>
+      <a href="#" class="me-3">BLOG</a>
+      <a href="#" class="me-3">PRESS</a>
+      <a href="#">CANADA</a>
+    </div>
+    <div class="mb-2">
+      <a href="#" class="me-2">Security</a> |
+      <a href="#" class="mx-2">Terms of Use</a> |
+      <a href="#" class="mx-2">Privacy</a> |
+      <a href="#" class="mx-2">Legal & Trademark Notices</a> |
+      <a href="#">About Intuit</a>
+    </div>
+    <p class="text-muted small mt-3">
+      Mint Bills is provided by Intuit Mint Bills, Inc., an authorized delegate of <a href="#" class="text-muted">Intuit Payments Inc.</a> in Washington state.<br>
+      © 2015 Intuit, Inc. All rights reserved. Terms, conditions, features, availability, pricing, fees, service and support options subject to change without notice.
+    </p>
+  </div>
+</div>
+
+</body>
+</html>
